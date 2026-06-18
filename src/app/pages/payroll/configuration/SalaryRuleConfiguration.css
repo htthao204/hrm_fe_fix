@@ -1,0 +1,492 @@
+/* SalaryRuleConfiguration.css */
+.salary-rule-configuration {
+  padding: 10px 20px 80px 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #bbbbbb #f0f0f0;
+  background: #f8f9fa;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.salary-rule-configuration::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.salary-rule-configuration::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+.salary-rule-configuration::-webkit-scrollbar-thumb {
+  background: #3b61bf;
+  border-radius: 4px;
+}
+
+.salary-rule-configuration::-webkit-scrollbar-thumb:hover {
+  background: #2a4a9e;
+}
+
+/* Header */
+.salary-rule-configuration h1 {
+  color: #1a237e;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #e1e5e9;
+}
+
+/* Navigation Tabs */
+.config-tabs {
+  display: flex;
+  background: white;
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e1e1;
+  gap: 4px;
+}
+
+.tab-link {
+  padding: 12px 20px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tab-link:hover {
+  background: #f8f9fa;
+  color: #3b61bf;
+}
+
+.tab-link.active {
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(59, 97, 191, 0.3);
+}
+
+/* Tab Content */
+.tab-content {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e1e1;
+  overflow: hidden;
+}
+
+.tab-pane {
+  padding: 0;
+}
+
+.tab-pane.active {
+  display: block;
+}
+
+/* Form Groups */
+.form-group {
+  padding: 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.form-group:last-child {
+  border-bottom: none;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  width: 100%;
+  max-width: 400px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #3b61bf;
+  box-shadow: 0 0 0 3px rgba(59, 97, 191, 0.1);
+}
+
+.form-group input[type="number"] {
+  width: 200px;
+}
+
+/* Tables */
+.rule-table,
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.rule-table th,
+.rule-table td,
+.data-table th,
+.data-table td {
+  border: 1px solid #e1e1e1;
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.rule-table th,
+.data-table th {
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  color: white;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.rule-table tr:nth-child(even),
+.data-table tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+.rule-table tr:hover,
+.data-table tr:hover {
+  background: #f0f4ff;
+}
+
+/* Buttons */
+.btn-add {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-add:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.btn-delete {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.3s ease;
+}
+
+.btn-delete:hover {
+  background: #c82333;
+  transform: translateY(-1px);
+}
+
+/* Action Buttons */
+.action-buttons {
+  margin-top: 30px;
+  padding: 20px;
+  border-top: 1px solid #e1e1e1;
+  display: flex;
+  gap: 12px;
+  background: white;
+  border-radius: 0 0 8px 8px;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 97, 191, 0.3);
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: #5a6268;
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #3b61bf;
+  border: 2px solid #3b61bf;
+  padding: 10px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: #3b61bf;
+  color: white;
+  transform: translateY(-1px);
+}
+
+/* Formula Preview */
+.formula-preview {
+  background: linear-gradient(135deg, #f8f9ff 0%, #f0f4ff 100%);
+  padding: 24px;
+  border-radius: 8px;
+  margin: 20px;
+  border-left: 4px solid #3b61bf;
+}
+
+.formula-preview h4 {
+  color: #1a237e;
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+.formula-breakdown div {
+  margin: 10px 0;
+  padding-left: 20px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.formula-breakdown strong {
+  color: #3b61bf;
+  font-weight: 600;
+}
+
+/* Rule Sections */
+.rule-section {
+  padding: 20px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.rule-section:last-child {
+  border-bottom: none;
+}
+
+.rule-section h4 {
+  color: #333;
+  margin-bottom: 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Formula Notes */
+.formula-notes {
+  background: #fff9e6;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 6px;
+  border-left: 4px solid #ffc107;
+}
+
+.formula-notes h4 {
+  color: #856404;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.formula-notes ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #856404;
+}
+
+.formula-notes li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* Input groups in tables */
+.data-table input,
+.data-table select {
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 100%;
+  font-size: 13px;
+  background: white;
+}
+
+.data-table input:focus,
+.data-table select:focus {
+  outline: none;
+  border-color: #3b61bf;
+  box-shadow: 0 0 0 2px rgba(59, 97, 191, 0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .salary-rule-configuration {
+    padding: 0 12px;
+  }
+
+  .config-tabs {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .tab-link {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .form-group input,
+  .form-group select {
+    max-width: 100%;
+  }
+
+  .rule-table,
+  .data-table {
+    font-size: 12px;
+  }
+
+  .rule-table th,
+  .rule-table td,
+  .data-table th,
+  .data-table td {
+    padding: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .salary-rule-configuration h1 {
+    font-size: 24px;
+  }
+
+  .formula-preview,
+  .formula-notes {
+    margin: 10px;
+    padding: 16px;
+  }
+
+  .formula-breakdown div {
+    font-size: 13px;
+  }
+}
+
+/* Loading State */
+.config-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  color: #666;
+  font-size: 16px;
+  background: white;
+  border-radius: 8px;
+  margin: 16px;
+}
+
+.config-loading::after {
+  content: "";
+  width: 20px;
+  height: 20px;
+  border: 2px solid #e1e1e1;
+  border-top: 2px solid #3b61bf;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-left: 12px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Status Indicators */
+.status-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-active {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.status-inactive {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+/* Card Style for Sections */
+.config-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e1e1;
+}
+
+.config-card h3 {
+  color: #1a237e;
+  margin-bottom: 16px;
+  font-size: 18px;
+  font-weight: 600;
+}

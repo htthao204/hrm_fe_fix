@@ -1,0 +1,25 @@
+.detail-section {
+  margin-bottom: 1rem;
+  background: #f8fafc;
+
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+}
+
+.detail-section h3 {
+  color: #1e40af;
+  border-bottom: 3px solid #3b82f6;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+/* Hiệu ứng hover cho các card */
+.detail-section .MuiBox-root {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.detail-section .MuiBox-root:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1) !important;
+}

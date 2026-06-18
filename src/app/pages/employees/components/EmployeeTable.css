@@ -1,0 +1,46 @@
+.employee-table-wrapper {
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.employee-table-container {
+  width: 100%;
+}
+
+/* Tăng kích thước font chữ và padding cho bảng */
+.employee-table-container table {
+  font-size: 14px; /* Tăng từ 13px lên 14px */
+}
+
+.employee-table-container th {
+  padding: 16px 12px; /* Tăng padding */
+  font-weight: 600;
+  font-size: 14px;
+  background-color: #f8fafc;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.employee-table-container td {
+  padding: 14px 12px; /* Tăng padding */
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+.employee-table-container tr:hover td {
+  background-color: #f8fafc;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .employee-table-container {
+    font-size: 13px;
+  }
+
+  .employee-table-container th,
+  .employee-table-container td {
+    padding: 12px 8px;
+  }
+}

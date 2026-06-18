@@ -1,0 +1,49 @@
+/* src/pages/employee/AttendanceSummaryPage.css */
+.attendance-summary-container {
+  padding: 10px 20px 0px 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #bbbbbb #f0f0f0;
+  background: #f8f9fa;
+  width: 100%;
+}
+
+.summary-card {
+  height: 100%;
+  transition: transform 0.2s ease-in-out;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px);
+}
+
+.total-card {
+  border-left: 4px solid #2196f3;
+}
+
+.present-card {
+  border-left: 4px solid #4caf50;
+}
+
+.hours-card {
+  border-left: 4px solid #00bcd4;
+}
+
+.overtime-card {
+  border-left: 4px solid #ff9800;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .attendance-summary-container {
+    padding: 12px;
+  }
+}
+
+/* Table responsive */
+@media (max-width: 1024px) {
+  .attendance-summary-container .MuiTableContainer-root {
+    overflow-x: auto;
+  }
+}

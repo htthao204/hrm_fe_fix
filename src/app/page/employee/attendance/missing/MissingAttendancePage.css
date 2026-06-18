@@ -1,0 +1,85 @@
+/* src/pages/employee/MissingAttendancePage.css */
+.missing-attendance-container {
+  padding: 10px 20px 80px 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #bbbbbb #f0f0f0;
+  background: #f8f9fa;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.summary-card {
+  height: 100%;
+  justify-content: "center";
+  align-items: "center";
+  transition: transform 0.2s ease-in-out;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px);
+}
+
+.total-card {
+  border-left: 4px solid #2196f3;
+}
+
+.pending-card {
+  border-left: 4px solid #ff9800;
+}
+
+.approved-card {
+  border-left: 4px solid #4caf50;
+}
+
+.rejected-card {
+  border-left: 4px solid #f44336;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .missing-attendance-container {
+    padding: 10px;
+  }
+}
+
+/* Table responsive */
+@media (max-width: 1024px) {
+  .missing-attendance-container .MuiTableContainer-root {
+    overflow-x: auto;
+  }
+}
+.detail-section {
+  margin-bottom: 1rem;
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Hiệu ứng hover cho các card trong modal */
+.detail-section .MuiBox-root {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.detail-section .MuiBox-root:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Animation cho modal */
+.MuiDialog-paper {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

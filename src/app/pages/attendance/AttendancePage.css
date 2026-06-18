@@ -1,0 +1,93 @@
+.attendance-container {
+  padding: 0px 10px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #d4d5d7 #f0f0f0;
+  background: #f8f9fa;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.attendance-container::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.attendance-container::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+.attendance-container::-webkit-scrollbar-thumb {
+  background: #3b61bf;
+  border-radius: 4px;
+}
+
+.attendance-container::-webkit-scrollbar-thumb:hover {
+  background: #2a4a9e;
+}
+
+.attendance-header {
+  margin-bottom: 24px;
+  padding-top: 16px;
+}
+
+.title {
+  color: #3b61bf;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.subtitle::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background-color: #666;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.table-paper {
+  padding-bottom: 40px !important;
+  border: 1px solid #e1e1e1 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+  background: white !important;
+  margin-bottom: 24px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .attendance-container {
+    padding: 0 12px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .attendance-header {
+    text-align: center;
+  }
+
+  .subtitle {
+    justify-content: center;
+  }
+}

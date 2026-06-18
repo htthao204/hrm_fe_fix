@@ -1,0 +1,18 @@
+/* src/pages/employee/components/LeaveBalanceTable.css */
+.leave-balance-table-wrapper {
+  width: 100%;
+}
+
+.leave-balance-table-wrapper .MuiTableRow-root:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+.leave-balance-table-wrapper .MuiTableCell-root {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.leave-balance-table-wrapper .MuiTableHead-root .MuiTableCell-root {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #333;
+}

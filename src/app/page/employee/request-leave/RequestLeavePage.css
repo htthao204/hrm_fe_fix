@@ -1,0 +1,12 @@
+.request-leave-container {
+  padding: 20px;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .request-leave-container {
+    padding: 12px;
+  }
+}

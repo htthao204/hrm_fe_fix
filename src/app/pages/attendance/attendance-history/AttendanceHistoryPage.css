@@ -1,0 +1,94 @@
+/* AttendanceHistoryPage.css */
+.attendance-history-page {
+  padding: 10px 20px 0px 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #bbbbbb #f0f0f0;
+  background: #f8f9fa;
+
+  width: 100%;
+}
+.attendance-history-page::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.attendance-history-page::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+.attendance-history-page::-webkit-scrollbar-thumb {
+  background: #3b61bf;
+  border-radius: 4px;
+}
+
+.attendance-history-page::-webkit-scrollbar-thumb:hover {
+  background: #2a4a9e;
+}
+
+.attendance-history-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e1e1;
+  overflow: hidden;
+}
+
+/* Table Header */
+.attendance-history-table-header {
+  height: 60px;
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+/* Alert Styles */
+.attendance-history-alert {
+  margin-bottom: 20px;
+}
+
+/* Summary Info */
+.summary-info {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .attendance-history-page {
+    padding: 0 12px;
+  }
+
+  .attendance-history-main {
+    height: auto;
+    min-height: 400px;
+  }
+
+  .attendance-history-table-header {
+    flex-direction: column;
+    gap: 8px;
+    height: auto;
+    padding: 12px;
+  }
+
+  .summary-info {
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .attendance-history-table-header {
+    padding: 10px 12px;
+  }
+}

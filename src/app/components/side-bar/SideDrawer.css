@@ -1,0 +1,399 @@
+SideDrawer.css .sidebar-logo {
+  width: 120px;
+  height: auto;
+  transition: all 0.3s ease;
+}
+
+.sidebar-toggle-btn {
+  color: #ffffff !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px !important;
+  padding: 8px !important;
+  transition: all 0.3s ease !important;
+}
+
+.sidebar-toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+  transform: scale(1.05);
+}
+
+.sidebar-divider {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.3) 50%,
+    transparent 100%
+  ) !important;
+  height: 1px;
+  margin: 8px 16px !important;
+}
+
+.sidebar-list {
+  flex-grow: 1;
+  padding: 8px 0 !important;
+}
+
+.sidebar-menu-item {
+  margin-bottom: 4px;
+}
+
+.sidebar-main-btn {
+  min-height: 48px !important;
+  padding: 12px 16px !important;
+  margin: 2px 8px !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.sidebar-main-btn.closed {
+  justify-content: center !important;
+  padding: 12px !important;
+  margin: 2px 12px !important;
+}
+
+.sidebar-main-btn:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  transform: translateX(4px);
+}
+
+.sidebar-main-btn.active {
+  background: rgba(255, 255, 255, 0.15) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-main-btn.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 60%;
+  background: #ffffff;
+  border-radius: 0 4px 4px 0;
+}
+
+.sidebar-icon {
+  min-width: 0 !important;
+  justify-content: center !important;
+  margin-right: 16px !important;
+  color: #ffffff !important;
+  transition: all 0.3s ease !important;
+}
+
+.sidebar-main-btn.closed .sidebar-icon {
+  margin-right: 0 !important;
+}
+
+.sidebar-text {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.sidebar-main-btn.closed .sidebar-text {
+  opacity: 0;
+}
+
+.sidebar-text .MuiTypography-root {
+  font-weight: 500 !important;
+  font-size: 0.9rem !important;
+  color: #ffffff !important;
+}
+
+.sidebar-main-btn.active .sidebar-text .MuiTypography-root {
+  font-weight: 600 !important;
+}
+
+.sidebar-expand-icon {
+  color: #ffffff !important;
+  transition: transform 0.3s ease !important;
+}
+
+.sidebar-submenu {
+  background: rgba(0, 0, 0, 0.1) !important;
+  margin: 4px 0 !important;
+}
+
+.sidebar-subitem {
+  min-height: 40px !important;
+  padding: 8px 16px 8px 48px !important;
+  margin: 1px 8px !important;
+  border-radius: 6px !important;
+  transition: all 0.2s ease !important;
+  border-left: 3px solid transparent;
+}
+
+.sidebar-subitem:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  transform: translateX(4px);
+}
+
+.sidebar-subitem.active {
+  background: rgba(255, 255, 255, 0.12) !important;
+  border-left-color: #ffffff;
+}
+
+.sidebar-subicon {
+  min-width: 0 !important;
+  justify-content: center !important;
+  margin-right: 12px !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.sidebar-subtext .MuiTypography-root {
+  font-size: 0.8rem !important;
+  font-weight: 400 !important;
+  color: rgba(255, 255, 255, 0.9) !important;
+  transition: all 0.2s ease !important;
+}
+
+.sidebar-subitem.active .sidebar-subtext .MuiTypography-root {
+  font-weight: 500 !important;
+  color: #ffffff !important;
+}
+
+.sidebar-footer {
+  justify-content: center !important;
+  min-height: 60px;
+  padding: 16px !important;
+}
+
+.sidebar-footer-text {
+  color: rgba(255, 255, 255, 0.6) !important;
+  font-size: 0.75rem !important;
+  text-align: center;
+  font-weight: 400 !important;
+}
+
+/* Scrollbar styling for sidebar */
+.MuiDrawer-paper::-webkit-scrollbar {
+  width: 4px;
+}
+
+.MuiDrawer-paper::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+}
+
+.MuiDrawer-paper::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 2px;
+}
+
+.MuiDrawer-paper::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+/* Animation for menu items */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.sidebar-menu-item {
+  animation: slideIn 0.3s ease forwards;
+}
+
+.sidebar-menu-item:nth-child(1) {
+  animation-delay: 0.05s;
+}
+.sidebar-menu-item:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.sidebar-menu-item:nth-child(3) {
+  animation-delay: 0.15s;
+}
+.sidebar-menu-item:nth-child(4) {
+  animation-delay: 0.2s;
+}
+.sidebar-menu-item:nth-child(5) {
+  animation-delay: 0.25s;
+}
+.sidebar-menu-item:nth-child(6) {
+  animation-delay: 0.3s;
+}
+.sidebar-menu-item:nth-child(7) {
+  animation-delay: 0.35s;
+}
+.sidebar-menu-item:nth-child(8) {
+  animation-delay: 0.4s;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .sidebar-main-btn {
+    margin: 2px 4px !important;
+    padding: 12px 8px !important;
+  }
+
+  .sidebar-subitem {
+    padding: 8px 12px 8px 40px !important;
+    margin: 1px 4px !important;
+  }
+
+  .sidebar-logo {
+    width: 100px;
+  }
+}
+.sidebar-logo {
+  height: 40px;
+  object-fit: contain;
+}
+
+.sidebar-toggle-btn {
+  color: white !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px !important;
+  padding: 6px !important;
+}
+
+.sidebar-toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+}
+
+.sidebar-divider {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  margin: 8px 0 !important;
+}
+
+.sidebar-list {
+  padding: 8px !important;
+  flex-grow: 1;
+}
+
+.sidebar-menu-item {
+  margin-bottom: 4px;
+}
+
+.sidebar-main-btn {
+  border-radius: 8px !important;
+  margin-bottom: 4px !important;
+  padding: 12px 16px !important;
+  transition: all 0.3s ease !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.sidebar-main-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: white !important;
+}
+
+.sidebar-main-btn.active {
+  background-color: rgba(255, 255, 255, 0.15) !important;
+  color: white !important;
+  border-left: 3px solid white;
+}
+
+.sidebar-icon {
+  min-width: 48px !important;
+  color: inherit !important;
+}
+
+.sidebar-text {
+  opacity: 1;
+  transition: opacity 0.3s ease;
+}
+
+.sidebar-text span {
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.sidebar-expand-icon {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 18px !important;
+}
+
+/* Submenu styles */
+.sidebar-submenu {
+  margin-left: 16px;
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-subitem {
+  border-radius: 6px !important;
+  margin-bottom: 2px !important;
+  padding: 8px 12px 8px 16px !important;
+  transition: all 0.2s ease !important;
+  color: rgba(255, 255, 255, 0.7) !important;
+  min-height: 40px !important;
+}
+
+.sidebar-subitem:hover {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  color: white !important;
+}
+
+.sidebar-subitem.active {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+  color: white !important;
+  border-left: 2px solid white;
+}
+
+.sidebar-subicon {
+  min-width: 36px !important;
+  color: inherit !important;
+}
+
+.sidebar-subicon svg {
+  font-size: 18px !important;
+}
+
+.sidebar-subtext span {
+  font-size: 13px;
+  font-weight: 400;
+}
+
+/* Submenu group styles */
+.sidebar-submenu-group {
+  padding: 8px 16px 4px 16px;
+  margin-top: 8px;
+}
+
+.sidebar-submenu-group:first-child {
+  margin-top: 0;
+}
+
+.sidebar-submenu-group-title {
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  color: rgba(255, 255, 255, 0.5) !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Footer */
+.sidebar-footer {
+  justify-content: center !important;
+  padding: 16px !important;
+}
+
+.sidebar-footer-text {
+  font-size: 12px !important;
+  color: rgba(255, 255, 255, 0.6) !important;
+  text-align: center;
+}
+
+/* Animation for smooth transitions */
+.MuiCollapse-root {
+  transition-duration: 0.3s !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sidebar-main-btn {
+    padding: 10px 12px !important;
+  }
+
+  .sidebar-subitem {
+    padding: 6px 8px 6px 12px !important;
+  }
+}

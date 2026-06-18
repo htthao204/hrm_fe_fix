@@ -1,0 +1,116 @@
+.toolbar-container {
+  margin-bottom: 0px;
+  padding-top: 16px;
+}
+
+.toolbar-breadcrumbs {
+  margin-bottom: 0px;
+}
+
+.breadcrumb-link {
+  color: #666 !important;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.breadcrumb-link:hover {
+  color: #3b61bf !important;
+}
+
+.breadcrumb-active {
+  color: #3b61bf !important;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.toolbar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+.toolbar-title-section {
+  flex: 1;
+}
+
+.toolbar-title {
+  color: #3b61bf !important;
+  font-size: 28px !important;
+  font-weight: 700 !important;
+  margin-bottom: 8px !important;
+  line-height: 1.2 !important;
+}
+
+.toolbar-subtitle {
+  color: #666 !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  line-height: 1.4 !important;
+}
+
+.toolbar-subtitle::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background-color: #666;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.toolbar-content {
+  margin-top: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .toolbar-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+
+  .toolbar-title {
+    font-size: 24px !important;
+  }
+
+  .toolbar-subtitle {
+    font-size: 14px !important;
+  }
+
+  .toolbar-actions {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .toolbar-container {
+    padding-top: 12px;
+  }
+
+  .toolbar-title {
+    font-size: 22px !important;
+    text-align: center;
+  }
+
+  .toolbar-subtitle {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .toolbar-actions {
+    justify-content: center;
+  }
+}

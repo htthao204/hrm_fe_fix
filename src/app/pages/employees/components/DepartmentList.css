@@ -1,0 +1,131 @@
+.department-list-container {
+  width: 100%;
+
+  height: 100%;
+}
+
+.department-list {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.department-list-header {
+  background: #3b61bf;
+  padding: 16px 20px;
+}
+
+.department-header-text {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.department-list-content {
+  background: #fff;
+}
+
+.department-nav {
+  width: 100%;
+}
+
+.department-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  border-bottom: 1px solid #f0f0f0;
+  background: transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-family: inherit;
+}
+
+.department-item:hover {
+  background-color: #f8f9fa;
+}
+
+.department-item.active {
+  background-color: #e3f2fd;
+}
+
+.department-item-text {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.department-collapse {
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.department-collapse.open {
+  max-height: 1000px;
+}
+
+.department-collapse.closed {
+  max-height: 0;
+}
+
+.department-loading {
+  display: flex;
+  justify-content: center;
+  padding: 24px 0;
+}
+
+.loading-spinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.department-empty {
+  padding: 16px;
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+}
+
+.department-info {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.department-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.department-manager {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Icon styles */
+.department-item svg {
+  width: 20px;
+  height: 20px;
+  color: #666;
+  flex-shrink: 0;
+}

@@ -1,0 +1,176 @@
+LateEarlyTable.css .late-early-table-header {
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.summary-info {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Custom styles for table */
+.late-early-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.late-early-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #333;
+  padding: 12px 16px;
+  border-bottom: 2px solid #e0e0e0;
+  text-align: left;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.late-early-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: top;
+}
+
+.late-early-table tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* Highlight rows based on status */
+.late-early-table tr.status-pending {
+  background-color: #fff3cd;
+}
+
+.late-early-table tr.status-pending:hover {
+  background-color: #ffeaa7;
+}
+
+/* Status badges */
+.status-pending {
+  background-color: #ff9800 !important;
+  color: white !important;
+}
+
+.status-handled {
+  background-color: #4caf50 !important;
+  color: white !important;
+}
+
+/* Late/Early chips */
+.late-chip {
+  border-color: #f44336 !important;
+  color: #f44336 !important;
+}
+
+.early-chip {
+  border-color: #ff9800 !important;
+  color: #ff9800 !important;
+}
+
+/* Action buttons container */
+.action-buttons {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Time indicators */
+.time-late {
+  color: #f44336;
+  font-weight: bold;
+}
+
+.time-early {
+  color: #ff9800;
+  font-weight: bold;
+}
+
+.time-normal {
+  color: #4caf50;
+}
+
+/* Empty state */
+.late-early-table-empty {
+  padding: 60px 20px;
+  text-align: center;
+  background: white;
+}
+
+.empty-state {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.empty-state h4 {
+  margin-bottom: 8px;
+  color: #333;
+  font-size: 18px;
+}
+
+.empty-state p {
+  color: #666;
+  margin-bottom: 0;
+}
+
+/* Custom scrollbar for table container */
+.late-early-table-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.late-early-table-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.late-early-table-container::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.late-early-table-container::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .late-early-table-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .summary-info {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .late-early-table-container {
+    margin: 0 -10px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .late-early-table {
+    min-width: 1100px;
+  }
+}
+
+.highlight-late {
+  background-color: #ffebee !important;
+}
+
+.highlight-early {
+  background-color: #fff3e0 !important;
+}
+
+.highlight-both {
+  background-color: #fbe9e7 !important;
+}

@@ -1,0 +1,173 @@
+/* AttendanceHistoryTable.css */
+.attendance-history-table-header {
+  height: 60px;
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.attendance-history-table-container {
+  flex: 1;
+  min-height: 0;
+  background: white;
+  overflow: auto;
+}
+
+.attendance-history-pagination {
+  height: 50px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background: white;
+  border-top: 1px solid #e1e1e1;
+  flex-shrink: 0;
+}
+
+/* Custom styles for table */
+.attendance-history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.attendance-history-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #333;
+  padding: 20px 16px;
+  border-bottom: 2px solid #e0e0e0;
+  text-align: left;
+  font-size: 14px;
+
+  letter-spacing: 0.5px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.attendance-history-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  vertical-align: top;
+  font-size: 14px;
+}
+
+.attendance-history-table tr:hover {
+  background-color: #f8f9fa;
+}
+
+.attendance-history-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.attendance-history-table tr:nth-child(even):hover {
+  background-color: #f1f3f4;
+}
+
+/* Time display */
+.time-display {
+  font-family: "Monospace", "Courier New", monospace;
+  font-weight: 600;
+  padding: 4px 8px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  border: 1px solid #e9ecef;
+  text-align: center;
+}
+
+/* Status badges */
+.status-present {
+  background-color: #4caf50 !important;
+  color: white !important;
+}
+
+.status-absent {
+  background-color: #f44336 !important;
+  color: white !important;
+}
+
+.status-late {
+  background-color: #ff9800 !important;
+  color: white !important;
+}
+
+.status-halfday {
+  background-color: #9c27b0 !important;
+  color: white !important;
+}
+
+.status-holiday {
+  background-color: #2196f3 !important;
+  color: white !important;
+}
+
+/* Empty state */
+.attendance-history-empty {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  color: #666;
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+  margin: 16px;
+  min-height: 300px;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .attendance-history-table-header {
+    flex-direction: column;
+    gap: 8px;
+    height: auto;
+    padding: 12px;
+  }
+
+  .attendance-history-table-container {
+    margin: 0 -10px;
+  }
+
+  .attendance-history-table {
+    min-width: 1200px;
+  }
+
+  .attendance-history-pagination {
+    padding: 12px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .attendance-history-table-header {
+    padding: 10px 12px;
+  }
+
+  .attendance-history-table th,
+  .attendance-history-table td {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+/* Custom scrollbar */
+.attendance-history-table-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.attendance-history-table-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.attendance-history-table-container::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.attendance-history-table-container::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}

@@ -1,0 +1,77 @@
+.overtime-amount {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.overtime-amount-positive {
+  color: #2e7d32;
+}
+.approval-table-header {
+  height: 60px;
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  flex-shrink: 0;
+}
+.overtime-hourly-rate {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Time range display */
+.overtime-time-range {
+  font-weight: 500;
+}
+.approval-table-container {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  background: #ffffff;
+}
+.overtime-shift-name {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Project code highlight */
+.overtime-project {
+  font-size: 12px;
+  color: #1976d2;
+  font-weight: 500;
+}
+
+/* Multiplier badge */
+.multiplier-badge {
+  background: rgba(156, 39, 176, 0.1);
+  color: #9c27b0;
+  /* padding: 4px 8px; */
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+/* Attachment icon */
+.attachment-indicator {
+  position: relative;
+}
+
+.attachment-indicator::after {
+  content: "";
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  width: 6px;
+  height: 6px;
+  background: #1976d2;
+  border-radius: 50%;
+}
+
+/* Special status for completed overtime */
+.status-completed {
+  background: rgba(2, 119, 189, 0.1);
+  color: #0277bd;
+  border: 1px solid rgba(2, 119, 189, 0.2);
+}

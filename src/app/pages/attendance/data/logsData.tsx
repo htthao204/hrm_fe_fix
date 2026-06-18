@@ -1,0 +1,63 @@
+//  logsRows — mẫu dữ liệu giống backend
+export const logsRows = [
+  {
+    id: 1,
+    employee_id: 1,
+    log_time: "2025-10-24T07:55:23.000Z",
+    action: "CHECKIN",
+    source: "FACE_RECOGNITION",
+    status: "SUCCESS",
+    created_at: "2025-10-24T07:56:00.000Z",
+    employee: {
+      id: 1,
+      fullName: "Nguyễn Bích Thủy",
+      email: "thuynbt5@gmail.com",
+      departmentId: 1,
+    },
+  },
+  {
+    id: 2,
+    employee_id: 1,
+    log_time: "2025-10-24T17:00:01.000Z",
+    action: "CHECKOUT",
+    source: "MOBILE_APP",
+    status: "SUCCESS",
+    created_at: "2025-10-24T17:01:00.000Z",
+    employee: {
+      id: 1,
+      fullName: "Nguyễn Bích Thủy",
+      email: "thuynbt5@gmail.com",
+      departmentId: 1,
+    },
+  },
+  {
+    id: 3,
+    employee_id: 1,
+    log_time: "2025-10-23T07:58:12.000Z",
+    action: "CHECKIN",
+    source: "FACE_RECOGNITION",
+    status: "SUCCESS",
+    created_at: "2025-10-23T07:58:30.000Z",
+    employee: {
+      id: 1,
+      fullName: "Nguyễn Bích Thủy",
+      email: "thuynbt5@gmail.com",
+      departmentId: 1,
+    },
+  },
+  {
+    id: 4,
+    employee_id: 1,
+    log_time: "2025-10-23T17:10:00.000Z",
+    action: "CHECKOUT",
+    source: "MOBILE_APP",
+    status: "FAILED",
+    created_at: "2025-10-23T17:11:00.000Z",
+    employee: {
+      id: 1,
+      fullName: "Nguyễn Bích Thủy",
+      email: "thuynbt5@gmail.com",
+      departmentId: 1,
+    },
+  },
+];

@@ -1,0 +1,320 @@
+/* DepartmentPage.css */
+.department-container {
+  padding: 10px 20px 100px 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #bbbbbb #f0f0f0;
+  background: #f8f9fa;
+  min-height: 100vh;
+  width: 100%;
+}
+.department-pagination {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+  background: white;
+  border-radius: 0 0 8px 8px;
+}
+
+/* Đảm bảp pagination hiển thị đẹp với theme Material-UI */
+.department-pagination .ant-pagination {
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+}
+
+.department-pagination .ant-select {
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+}
+
+.department-pagination .ant-btn {
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.department-container::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.department-container::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+.department-container::-webkit-scrollbar-thumb {
+  background: #3b61bf;
+  border-radius: 4px;
+}
+
+.department-container::-webkit-scrollbar-thumb:hover {
+  background: #2a4a9e;
+}
+
+/* Table Header */
+.department-table-header {
+  height: 10px;
+
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.department-table-container {
+  overflow: auto;
+  max-height: 50vh;
+}
+
+/* Grid View */
+.department-grid-view {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  padding: 16px;
+
+  flex: 1;
+  min-height: 0;
+  align-content: flex-start;
+}
+
+.department-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  border: 1px solid #e1e1e1;
+  height: fit-content;
+}
+
+.department-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.department-card-content {
+  padding: 16px;
+}
+
+.department-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.department-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #3b61bf;
+  line-height: 1.2;
+  word-wrap: break-word;
+}
+
+.department-manager {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+  word-wrap: break-word;
+}
+
+.department-employee-count {
+  font-size: 13px;
+  color: #888;
+  line-height: 1.3;
+  word-wrap: break-word;
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  display: inline-block;
+  min-width: 100px;
+}
+
+.status-active {
+  background-color: #d1fae5;
+  color: #059669;
+}
+
+.status-inactive {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+/* 
+/* Pagination */
+.department-pagination {
+  height: 50px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  background: white;
+  border-top: 1px solid #e1e1e1;
+  flex-shrink: 0;
+}
+*/
+
+/* Record Number Selector */
+.record-selector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 14px;
+}
+
+.record-selector select {
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.record-selector select:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.record-selector select:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.record-selector option {
+  background: white;
+  color: #333;
+}
+
+/* Loading State */
+.department-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  color: #666;
+  font-size: 16px;
+  background: white;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+.department-loading::after {
+  content: "";
+  width: 20px;
+  height: 20px;
+  border: 2px solid #e1e1e1;
+  border-top: 2px solid #3b61bf;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-left: 12px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Empty State */
+.department-empty {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  color: #666;
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+  margin: 16px;
+  min-height: 300px;
+}
+
+.department-empty-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.department-empty-text {
+  font-size: 16px;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.department-empty-subtext {
+  font-size: 14px;
+  color: #888;
+}
+
+/* Scrollbar Styling */
+.department-main::-webkit-scrollbar,
+.department-table-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.department-main::-webkit-scrollbar-track,
+.department-table-container::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 3px;
+}
+
+.department-main::-webkit-scrollbar-thumb,
+.department-table-container::-webkit-scrollbar-thumb {
+  background: #3b61bf;
+  border-radius: 3px;
+}
+
+.department-main::-webkit-scrollbar-thumb:hover,
+.department-table-container::-webkit-scrollbar-thumb:hover {
+  background: #2a4a9e;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .department-container {
+    padding: 0 12px;
+  }
+
+  .department-main {
+    height: auto;
+    min-height: 400px;
+  }
+
+  .department-grid-view {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .department-table-header {
+    flex-direction: column;
+    gap: 8px;
+    height: auto;
+    padding: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .department-grid-view {
+    grid-template-columns: 1fr;
+  }
+
+  .department-card-content {
+    padding: 12px;
+  }
+}

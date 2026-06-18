@@ -1,0 +1,76 @@
+.approval-table-container .table-container {
+  overflow-x: auto;
+}
+
+/* Scrollbar cho table */
+.approval-table-container .table-container::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.approval-table-container .table-container::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.approval-table-container .table-container::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+/* Pagination */
+.approval-pagination {
+  display: flex;
+  justify-content: flex-end;
+  padding: 20px;
+  background: white;
+  border-top: 1px solid #e0e0e0;
+  border-radius: 0 0 8px 8px;
+}
+.approval-table-container .table-container::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* THÊM CÁC STYLE CƠ BẢN */
+.approval-table-wrapper {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  min-height: 400px;
+}
+
+.approval-table-header {
+  height: 60px;
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  padding: 20px 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+/* CHECKBOX STYLES - CÓ THỂ THIẾU */
+.adjustment-checkbox {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  border: 2px solid #cbd5e1;
+  cursor: pointer;
+}
+
+.adjustment-checkbox:checked {
+  background-color: #1976d2;
+  border-color: #1976d2;
+}
+
+/* TABLE ROW STYLES */
+.approval-table-row {
+  transition: background-color 0.2s ease;
+}
+
+.approval-table-row:hover {
+  background-color: rgba(0, 0, 0, 0.02) !important;
+}

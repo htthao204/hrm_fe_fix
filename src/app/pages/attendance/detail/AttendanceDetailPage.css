@@ -1,0 +1,122 @@
+/* AttendanceDetailPage.css */
+.attendance-detail-page {
+  padding: 0 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #3b61bf #f0f0f0;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.attendance-detail-page::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.attendance-detail-page::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+.attendance-detail-page::-webkit-scrollbar-thumb {
+  background: #3b61bf;
+  border-radius: 4px;
+}
+
+.attendance-detail-page::-webkit-scrollbar-thumb:hover {
+  background: #2a4a9e;
+}
+
+/* Main Content */
+.attendance-detail-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: calc(100vh - 400px);
+  min-height: 500px;
+}
+
+.attendance-detail-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e1e1;
+  overflow: hidden;
+}
+
+/* Table Header */
+.attendance-detail-table-header {
+  height: 60px;
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.attendance-detail-table-container {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+}
+
+/* Loading State */
+.attendance-detail-loading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  color: #666;
+  font-size: 16px;
+  background: white;
+}
+
+/* Alert Styles */
+.attendance-detail-alert {
+  margin-bottom: 20px;
+}
+
+/* Summary Info */
+.summary-info {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .attendance-detail-page {
+    padding: 0 12px;
+  }
+
+  .attendance-detail-main {
+    height: auto;
+    min-height: 400px;
+  }
+
+  .attendance-detail-table-header {
+    flex-direction: column;
+    gap: 8px;
+    height: auto;
+    padding: 12px;
+  }
+
+  .summary-info {
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .attendance-detail-table-header {
+    padding: 10px 12px;
+  }
+}

@@ -1,0 +1,177 @@
+.alert-container {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #aeafb1 #f0f0f0;
+  background: #f8f9fa;
+}
+
+.alert-stats-section {
+  padding: 20px;
+}
+
+.stat-card {
+  height: 140px;
+  transition: all 0.3s ease;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.stat-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+}
+
+.stat-card-critical {
+  border-left: 4px solid #f44336;
+  background: linear-gradient(135deg, #fff5f5 0%, #ffeaea 100%);
+}
+
+.stat-card-critical::before {
+  background-color: #f44336;
+}
+
+.stat-card-warning {
+  border-left: 4px solid #ff9800;
+  background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+}
+
+.stat-card-warning::before {
+  background-color: #ff9800;
+}
+
+.stat-card-info {
+  border-left: 4px solid #2196f3;
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+}
+
+.stat-card-info::before {
+  background-color: #2196f3;
+}
+
+.stat-card-unread {
+  border-left: 4px solid #ff5722;
+  background: linear-gradient(135deg, #fbe9e7 0%, #ffccbc 100%);
+}
+
+.stat-card-unread::before {
+  background-color: #ff5722;
+}
+
+.stat-card-total {
+  border-left: 4px solid #9c27b0;
+  background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+}
+
+.stat-card-total::before {
+  background-color: #9c27b0;
+}
+
+.global-alert-banner {
+  padding: 0 20px 10px 20px;
+}
+/* 
+.alert-main {
+  padding: 0 20px 20px 20px;
+} */
+
+.alert-layout {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Severity badges */
+.severity-critical {
+  background-color: #f44336 !important;
+  color: white !important;
+}
+
+.severity-warning {
+  background-color: #ff9800 !important;
+  color: white !important;
+}
+
+.severity-info {
+  background-color: #2196f3 !important;
+  color: white !important;
+}
+
+/* Status badges */
+.status-pending {
+  background-color: #ff9800 !important;
+  color: white !important;
+}
+
+.status-processing {
+  background-color: #2196f3 !important;
+  color: white !important;
+}
+
+.status-resolved {
+  background-color: #4caf50 !important;
+  color: white !important;
+}
+
+/* Unread indicator */
+.unread-indicator {
+  position: relative;
+}
+
+.unread-indicator::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: -8px;
+  width: 8px;
+  height: 8px;
+  background-color: #f44336;
+  border-radius: 50%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .alert-stats-section {
+    padding: 10px;
+  }
+
+  .alert-main {
+    padding: 0 10px 10px 10px;
+  }
+
+  .stat-card {
+    height: 120px;
+  }
+
+  .global-alert-banner {
+    padding: 0 10px 10px 10px;
+  }
+}
+
+/* Animation for new alerts */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(244, 67, 54, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(244, 67, 54, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(244, 67, 54, 0);
+  }
+}
+
+.new-alert {
+  animation: pulse 2s infinite;
+}

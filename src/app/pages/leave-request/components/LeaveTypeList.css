@@ -1,0 +1,146 @@
+/* LeaveTypeList.css */
+.leave-type-list-container {
+  width: 280px;
+  min-width: 280px;
+  flex-shrink: 0;
+  height: 100%;
+}
+
+.leave-type-list {
+  height: 100%;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e1e1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.leave-type-list-header {
+  background: #3b61bf;
+  padding: 5px 16px;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  flex-shrink: 0;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.leave-type-list-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0;
+}
+
+.leave-type-item {
+  padding: 12px 16px !important;
+  border-bottom: 1px solid #f0f0f0 !important;
+  transition: all 0.2s ease !important;
+  margin: 0 !important;
+}
+
+.leave-type-item:hover {
+  background-color: #f8f9fa !important;
+}
+
+.leave-type-item.active {
+  background-color: #e3f2fd !important;
+  border-left: 3px solid #3b61bf !important;
+  color: #3b61bf !important;
+}
+
+.leave-type-item .MuiListItemText-primary {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: inherit !important;
+}
+
+.leave-type-item.active .MuiListItemText-primary {
+  font-weight: 600 !important;
+  color: #3b61bf !important;
+}
+
+.leave-type-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.load-more-trigger {
+  height: 1px;
+  visibility: hidden;
+}
+
+/* Scrollbar styling */
+.leave-type-list-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.leave-type-list-content::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 3px;
+}
+
+.leave-type-list-content::-webkit-scrollbar-thumb {
+  background: #3b61bf;
+  border-radius: 3px;
+}
+
+.leave-type-list-content::-webkit-scrollbar-thumb:hover {
+  background: #2a4a9e;
+}
+
+/* Empty state */
+.leave-type-empty {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  color: #666;
+  text-align: center;
+}
+
+.leave-type-empty-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+  opacity: 0.5;
+}
+
+.leave-type-empty-text {
+  font-size: 14px;
+  color: #888;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .leave-type-list-container {
+    width: 240px;
+    min-width: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .leave-type-list-container {
+    width: 100%;
+    min-width: 100%;
+    height: 300px;
+  }
+
+  .leave-type-list {
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .leave-type-list-header {
+    padding: 10px 12px;
+  }
+
+  .leave-type-item {
+    padding: 10px 12px !important;
+  }
+}

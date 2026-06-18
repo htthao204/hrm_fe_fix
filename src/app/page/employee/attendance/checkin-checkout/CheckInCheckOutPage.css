@@ -1,0 +1,480 @@
+/* src/pages/employee/CheckInCheckOutPage.css */
+
+.checkin-checkout-page {
+  padding: 10px 20px 80px 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #bbbbbb #f0f0f0;
+  background: #f8f9fa;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Glass Card Effect */
+.glass-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(25, 118, 210, 0.1);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Stat Cards */
+.stat-card {
+  padding: 16px;
+  text-align: center;
+  border-radius: 8px;
+  color: white;
+  background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
+  box-shadow: 0 4px 20px rgba(25, 118, 210, 0.3);
+}
+
+.stat-card.success {
+  background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
+}
+
+.stat-card.warning {
+  background: linear-gradient(135deg, #ed6c02 0%, #e65100 100%);
+}
+
+.stat-card.error {
+  background: linear-gradient(135deg, #d32f2f 0%, #c62828 100%);
+}
+
+/* Main Action Button */
+.action-button {
+  min-width: 280px;
+  padding: 20px 16px;
+  font-size: 1.2rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
+  box-shadow: 0 6px 20px rgba(25, 118, 210, 0.4);
+  transition: all 0.3s ease-in-out;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.action-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(25, 118, 210, 0.6);
+}
+
+.action-button:disabled {
+  background: #e0e0e0;
+  box-shadow: none;
+  transform: none;
+  cursor: not-allowed;
+}
+
+/* Recognition Face Item */
+.face-item {
+  padding: 20px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 2px solid rgba(46, 125, 50, 0.2);
+  background: linear-gradient(
+    135deg,
+    rgba(76, 175, 80, 0.1) 0%,
+    rgba(255, 255, 255, 0.8) 100%
+  );
+  transition: all 0.3s ease-in-out;
+}
+
+.face-item:hover {
+  border-color: rgba(46, 125, 50, 0.4);
+  box-shadow: 0 4px 20px rgba(46, 125, 50, 0.15);
+}
+
+/* Camera Container */
+.camera-container {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  background: black;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(25, 118, 210, 0.2);
+}
+
+.camera-video {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.camera-loading {
+  padding: 32px;
+  color: white;
+  text-align: center;
+}
+
+/* Status Chips */
+.status-chip {
+  border-radius: 8px;
+  font-weight: bold;
+  padding: 4px 8px;
+}
+
+/* Section Headers */
+.section-header {
+  background: linear-gradient(
+    135deg,
+    rgba(25, 118, 210, 0.1) 0%,
+    rgba(66, 165, 245, 0.05) 100%
+  );
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-bottom: 16px;
+  border-left: 4px solid #1976d2;
+}
+
+/* Page Header */
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: linear-gradient(135deg, #1976d2 0%, #7b1fa2 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+/* Alert Messages */
+.alert-message {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(0, 0, 0, 0.3);
+}
+
+.alert-message.success {
+  border-color: rgba(46, 125, 50, 0.3);
+  background: linear-gradient(
+    135deg,
+    rgba(76, 175, 80, 0.1) 0%,
+    rgba(46, 125, 50, 0.05) 100%
+  );
+}
+
+.alert-message.error {
+  border-color: rgba(211, 47, 47, 0.3);
+  background: linear-gradient(
+    135deg,
+    rgba(239, 83, 80, 0.1) 0%,
+    rgba(211, 47, 47, 0.05) 100%
+  );
+}
+
+/* Info Items */
+.info-item {
+  display: flex;
+  align-items: center;
+}
+
+.info-icon {
+  padding: 8px;
+  border-radius: 8px;
+  background: rgba(25, 118, 210, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-content {
+  flex: 1;
+}
+
+.info-label {
+  font-weight: 500;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.info-value {
+  font-weight: bold;
+  color: #1976d2;
+}
+
+/* Dialog Styles */
+.camera-dialog {
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.95) 0%,
+    rgba(250, 250, 250, 0.95) 100%
+  );
+  backdrop-filter: blur(20px);
+}
+
+.dialog-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dialog-actions {
+  justify-content: center;
+  gap: 24px;
+  padding: 24px;
+}
+
+/* Button Variants */
+.btn-outlined {
+  border-radius: 8px;
+  padding: 8px 24px;
+  font-weight: bold;
+  border-width: 2px;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-outlined:hover {
+  border-width: 2px;
+  transform: translateY(-2px);
+}
+
+.btn-contained {
+  border-radius: 8px;
+  padding: 8px 24px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #1976d2 0%, #1565c0 100%);
+  box-shadow: 0 6px 20px rgba(25, 118, 210, 0.4);
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-contained:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(25, 118, 210, 0.6);
+}
+
+/* Instruction Text */
+.instruction-text {
+  margin-top: 24px;
+  text-align: center;
+  padding: 16px;
+  border-radius: 8px;
+  background: rgba(25, 118, 210, 0.05);
+  border: 1px solid rgba(25, 118, 210, 0.1);
+}
+
+/* Recognition Results */
+.recognition-results {
+  margin-top: 24px;
+}
+
+.attendance-success {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  border: 2px solid rgba(46, 125, 50, 0.3);
+  background: linear-gradient(
+    135deg,
+    rgba(76, 175, 80, 0.1) 0%,
+    rgba(46, 125, 50, 0.05) 100%
+  );
+}
+
+.attendance-success-icon {
+  font-size: 32px;
+}
+
+/* Utility Classes */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-align-center {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mb-2 {
+  margin-bottom: 16px;
+}
+
+.mb-3 {
+  margin-bottom: 24px;
+}
+
+.mt-2 {
+  margin-top: 16px;
+}
+
+.mt-3 {
+  margin-top: 24px;
+}
+
+.p-2 {
+  padding: 16px;
+}
+
+.p-3 {
+  padding: 24px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .checkin-checkout-page {
+    padding: 16px 0;
+  }
+
+  .action-button {
+    min-width: 100%;
+    font-size: 1.1rem;
+    padding: 16px;
+  }
+
+  .camera-container {
+    min-height: 300px;
+  }
+
+  .page-header {
+    font-size: 1.5rem;
+  }
+
+  .dialog-actions {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .info-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .glass-card {
+    margin: 0 -8px;
+    border-radius: 0;
+  }
+
+  .section-header {
+    margin-left: -8px;
+    margin-right: -8px;
+    border-radius: 0;
+  }
+}
+/* CheckInCheckOutPage.css */
+.camera-container {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background: #000;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.camera-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.camera-loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+}
+
+.camera-dialog .MuiDialog-paper {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-card {
+  padding: 16px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.stat-card.success {
+  background: linear-gradient(135deg, #4caf50, #45a049);
+  color: white;
+}
+
+.stat-card.warning {
+  background: linear-gradient(135deg, #ff9800, #f57c00);
+  color: white;
+}
+
+.stat-card.error {
+  background: linear-gradient(135deg, #f44336, #d32f2f);
+  color: white;
+}
+
+.flex-align-center {
+  display: flex;
+  align-items: center;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mt-3 {
+  margin-top: 24px;
+}
+
+.mb-2 {
+  margin-bottom: 16px;
+}
+
+.py-4 {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}

@@ -1,0 +1,427 @@
+/* Header.css */
+.header-appbar {
+  backdrop-filter: blur(10px);
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%) !important;
+}
+
+.header-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px !important;
+  min-height: 64px !important;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.menu-toggle-btn {
+  color: #3b61bf !important;
+  background: rgba(59, 97, 191, 0.1) !important;
+  border-radius: 8px !important;
+  padding: 8px !important;
+  transition: all 0.3s ease !important;
+}
+
+.menu-toggle-btn:hover {
+  background: rgba(59, 97, 191, 0.2) !important;
+  transform: scale(1.05);
+}
+
+.menu-toggle-icon {
+  font-size: 24px !important;
+}
+
+.header-title {
+  color: #3b61bf !important;
+  font-weight: 700 !important;
+  font-size: 1.25rem !important;
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header-action-btn {
+  color: #666 !important;
+  background: transparent !important;
+  border-radius: 8px !important;
+  padding: 8px !important;
+  transition: all 0.3s ease !important;
+  position: relative;
+}
+
+.header-action-btn:hover {
+  background: rgba(59, 97, 191, 0.1) !important;
+  color: #3b61bf !important;
+  transform: translateY(-1px);
+}
+
+.header-icon {
+  font-size: 24px !important;
+}
+
+.notification-badge .MuiBadge-badge {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+  font-size: 0.7rem;
+  font-weight: 600;
+  border: 2px solid #ffffff;
+}
+
+.profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px !important;
+}
+
+.profile-icon {
+  font-size: 32px !important;
+  color: #3b61bf !important;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.user-name {
+  color: #666;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.mobile-menu-btn {
+  display: none !important;
+}
+
+/* Menu Styles */
+.header-menu {
+  margin-top: 8px !important;
+}
+
+.header-menu-paper {
+  border-radius: 12px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  min-width: 200px;
+  overflow: hidden;
+}
+
+.header-menu-item {
+  padding: 12px 16px !important;
+  transition: all 0.2s ease !important;
+}
+
+.header-menu-item:hover {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%) !important;
+}
+
+.header-menu-item.logout:hover {
+  background: linear-gradient(135deg, #fff5f5 0%, #fed7d7 100%) !important;
+}
+
+.menu-icon {
+  color: #666 !important;
+  font-size: 20px !important;
+  margin-right: 12px;
+}
+
+.header-menu-item:hover .menu-icon {
+  color: #3b61bf !important;
+}
+
+.header-menu-item.logout:hover .menu-icon {
+  color: #e53e3e !important;
+}
+
+.menu-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.1) 50%,
+    transparent 100%
+  );
+  margin: 4px 0;
+}
+
+.notification-title {
+  color: #333 !important;
+  font-weight: 600 !important;
+  margin-bottom: 4px !important;
+}
+
+.notification-subtitle {
+  color: #666 !important;
+}
+
+.notification-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.notification-message {
+  color: #333 !important;
+  font-weight: 500 !important;
+}
+
+.notification-time {
+  color: #888 !important;
+}
+
+.view-all {
+  justify-content: center !important;
+}
+
+.view-all-text {
+  color: #3b61bf !important;
+  font-weight: 500 !important;
+  text-align: center;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .header-toolbar {
+    padding: 0 16px !important;
+  }
+
+  .header-title {
+    font-size: 1.1rem !important;
+  }
+
+  .user-info {
+    display: none;
+  }
+
+  .profile-btn {
+    padding: 8px !important;
+  }
+
+  .mobile-menu-btn {
+    display: flex !important;
+  }
+
+  .header-action-btn:not(.mobile-menu-btn):not(.profile-btn) {
+    display: none !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-title {
+    display: none;
+  }
+
+  .header-left {
+    gap: 8px;
+  }
+}
+
+/* Mobile menu specific styles */
+.header-menu.mobile {
+  margin-top: 8px !important;
+}
+
+.mobile-icon-btn {
+  color: #666 !important;
+  margin-right: 12px !important;
+}
+
+.mobile-icon {
+  font-size: 24px !important;
+}
+
+.mobile-menu-text {
+  color: #333 !important;
+  font-weight: 500 !important;
+}
+
+/* Animation for header elements */
+@keyframes slideInFromTop {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header-appbar {
+  animation: slideInFromTop 0.3s ease;
+}
+/* Thêm vào file Header.css */
+
+/* Notification Menu Styles */
+.notification-menu-paper {
+  width: 380px;
+  max-height: 500px;
+  border-radius: 12px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12) !important;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.notification-header {
+  padding: 16px 20px 12px;
+  background: #3b61bf;
+  color: white;
+}
+
+.notification-title-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.notification-title {
+  font-weight: 700 !important;
+  color: white !important;
+  font-size: 1.1rem !important;
+}
+
+.unread-badge {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+}
+
+.mark-all-read {
+  color: rgba(255, 255, 255, 0.9) !important;
+  cursor: pointer;
+  font-weight: 500 !important;
+  transition: all 0.2s ease;
+}
+
+.mark-all-read:hover {
+  color: white !important;
+  text-decoration: underline;
+}
+
+.notification-list {
+  max-height: 300px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  padding: 4px 0;
+}
+
+.notification-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex-direction: row;
+  padding: 12px 16px !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.notification-item:hover {
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.notification-item.unread {
+  background: rgba(33, 150, 243, 0.04);
+}
+
+.notification-item.unread:hover {
+  background: rgba(33, 150, 243, 0.08);
+}
+
+.notification-icon {
+  font-size: 1.2rem;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.notification-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.notification-message {
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+  margin-bottom: 4px !important;
+  word-wrap: break-word;
+}
+
+.notification-message.unread {
+  color: #1976d2 !important;
+  font-weight: 600 !important;
+}
+
+.notification-message.read {
+  color: rgba(0, 0, 0, 0.7) !important;
+}
+
+.notification-time {
+  color: rgba(0, 0, 0, 0.5) !important;
+  font-weight: 400 !important;
+}
+
+.unread-dot {
+  width: 8px;
+  height: 8px;
+  background: #1976d2;
+  border-radius: 50%;
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.view-all {
+  justify-content: center !important;
+  padding: 12px 16px !important;
+}
+
+.view-all-text {
+  color: #1976d2 !important;
+  font-weight: 600 !important;
+  text-align: center;
+  width: 100%;
+}
+
+/* Scrollbar styling for notification list */
+.notification-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.notification-list::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 3px;
+}
+
+.notification-list::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 3px;
+}
+
+.notification-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .notification-menu-paper {
+    width: 320px;
+    margin-right: 8px;
+  }
+}

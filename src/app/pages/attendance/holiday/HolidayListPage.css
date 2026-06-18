@@ -1,0 +1,238 @@
+.holiday-page {
+  padding: 10px 20px 80px 20px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #bbbbbb #f0f0f0;
+  background: #f8f9fa;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.holiday-page::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.holiday-page::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+.holiday-page::-webkit-scrollbar-thumb {
+  background: #3b61bf;
+  border-radius: 4px;
+}
+
+.holiday-page::-webkit-scrollbar-thumb:hover {
+  background: #2a4a9e;
+}
+
+.holiday-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e1e1;
+  overflow: hidden;
+}
+
+/* Table Header */
+.holiday-table-header {
+  height: 60px;
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.holiday-table-container {
+  flex: 1;
+  overflow: auto;
+  min-height: 0;
+}
+
+/* Pagination */
+.holiday-pagination {
+  height: 50px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  background: white;
+  border-top: 1px solid #e1e1e1;
+  flex-shrink: 0;
+}
+
+/* Upcoming Holidays */
+.upcoming-holiday-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e1e1e1;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.upcoming-holiday-card .MuiCardContent-root {
+  padding: 20px;
+}
+
+.holiday-paper {
+  border-radius: 8px;
+  border-left: 4px solid;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.holiday-paper:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Status badges */
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-active {
+  background-color: #d1fae5;
+  color: #059669;
+}
+
+.status-inactive {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+
+.status-past {
+  background-color: #f3f4f6;
+  color: #6b7280;
+}
+
+/* Action buttons */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.action-btn.edit {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.action-btn.edit:hover {
+  background: #bbdefb;
+}
+
+.action-btn.delete {
+  background: #ffebee;
+  color: #d32f2f;
+}
+
+.action-btn.delete:hover {
+  background: #ffcdd2;
+}
+
+/* Loading State */
+.holiday-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  color: #666;
+  font-size: 16px;
+  background: white;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+/* Empty State */
+.holiday-empty {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  color: #666;
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+  margin: 16px;
+  min-height: 300px;
+}
+
+/* Modal Styles */
+.holiday-modal .MuiDialog-paper {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.holiday-modal-title {
+  background: linear-gradient(135deg, #3b61bf 0%, #2a4a9e 100%);
+  color: white !important;
+  padding: 20px 24px !important;
+  display: flex;
+  align-items: center;
+}
+
+.holiday-modal-title .MuiSvgIcon-root {
+  color: white !important;
+}
+
+/* Alert Styles */
+.holiday-alert {
+  margin-bottom: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .holiday-page {
+    padding: 0 12px;
+  }
+
+  .holiday-main {
+    height: auto;
+    min-height: 400px;
+  }
+
+  .holiday-table-header {
+    flex-direction: column;
+    gap: 8px;
+    height: auto;
+    padding: 12px;
+  }
+
+  .upcoming-holiday-card .MuiCardContent-root {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .action-buttons {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .holiday-paper {
+    padding: 12px;
+  }
+}
